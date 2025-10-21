@@ -10,7 +10,7 @@ if (!isset($_SESSION['usuario'])) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Panel Principal - Kiosko_Bazar</title>
+    <title>Panel Principal - Sistema de ventas</title>
     <link rel="stylesheet" href="../assets/style.css">
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <style>
@@ -53,34 +53,57 @@ if (!isset($_SESSION['usuario'])) {
 </head>
 
 <body>
+
+
     <div class="main-content">
-        <h1>Bienvenido, <?php echo $_SESSION['usuario']; ?>!</h1>
-        <nav class="navbar">
-            <div class="nav-container">
-                <input type="checkbox" id="menu-toggle" class="menu-toggle">
-                <label for="menu-toggle" class="menu-icon">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </label>
-                <div class="nav-links">
-                    <a href="productos.php">Productos</a>
-                    <a href="ventas.php">Ventas</a>
-                    <a href="usuarios.php">Usuarios</a>
-                    <a href="reportes.php">Reportes</a>
-                    <a href="logout.php">Salir</a>
-                </div>
-            </div>
-        </nav>
-        <hr>
-        <div class="card card-kiosko">
+        <div class="header-bar">
+            <h1 class="header-title">Sistema de Ventas</h1>
+        </div>
+        <div class="main-content">
+        <div class="card card-kiosko" style="margin-bottom: 32px;">
             <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Kiosko" class="kiosko-img">
-            <h2>💪Kiosko_Bazar👌</h2>
-            <p>¡Bienvenido al sistema de ventas para kiosko o bazar en Satélite Norte! Administra productos, ventas y reportes de manera fácil y moderna. Ideal para Mypes en Bolivia.</p>
+            <h1 style="margin-bottom: 8px;">Bienvenido, <?php echo $_SESSION['usuario']; ?>!</h1>
+            <p>¡Gestiona tu tienda de moda de forma moderna y sencilla!</p>
+        </div>
+        <div class="dashboard-cards">
+            <div class="card card-dashboard">
+                <a href="productos.php">
+                    <div class="icon-dashboard"><span>📦</span></div>
+                    <h3>Productos</h3>
+                    <p>Gestiona tus productos</p>
+                </a>
+            </div>
+            <div class="card card-dashboard">
+                <a href="ventas.php">
+                    <div class="icon-dashboard"><span>💸</span></div>
+                    <h3>Ventas</h3>
+                    <p>Registra y consulta ventas</p>
+                </a>
+            </div>
+            <div class="card card-dashboard">
+                <a href="usuarios.php">
+                    <div class="icon-dashboard"><span>👤</span></div>
+                    <h3>Usuarios</h3>
+                    <p>Administra usuarios</p>
+                </a>
+            </div>
+            <div class="card card-dashboard">
+                <a href="reportes.php">
+                    <div class="icon-dashboard"><span>📊</span></div>
+                    <h3>Reportes</h3>
+                    <p>Visualiza reportes</p>
+                </a>
+            </div>
+            <div class="card card-dashboard">
+                <a href="logout.php">
+                    <div class="icon-dashboard"><span>🚪</span></div>
+                    <h3>Salir</h3>
+                    <p>Cerrar sesión</p>
+                </a>
+            </div>
         </div>
     </div>
     <?php include '../includes/footer.php'; ?>
-
 
 </body>
 </html>

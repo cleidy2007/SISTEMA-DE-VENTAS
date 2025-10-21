@@ -41,7 +41,7 @@ if (isset($_POST['agregar'])) {
             $mensajeTipo = "success";
         } else {
             $mensaje = "Error al crear usuario.";
-            $mensajeTipo = "error";
+            $mensajeTipo = "error"
         }
     }
 }

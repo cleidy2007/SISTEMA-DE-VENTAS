@@ -39,17 +39,6 @@ $productos = $conn->query("SELECT * FROM productos");
     <div class="container">
         <h2>Gestión de Productos</h2>
 
-        <?php if (isset($mensaje)): ?>
-        <script>
-        Swal.fire({
-            icon: '<?= $tipo ?>',
-            title: '<?= $tipo === "success" ? "Éxito" : "Error" ?>',
-            text: '<?= $mensaje ?>',
-            confirmButtonText: 'Aceptar'
-        });
-        </script>
-        <?php endif; ?>
-
         <div class="card">
             <form method="POST">
                 <input type="text" name="nombre" placeholder="Nombre" required>
@@ -60,22 +49,27 @@ $productos = $conn->query("SELECT * FROM productos");
             </form>
         </div>
 
-        <a href="index.php" class="btn-volver">Volver al panel</a>
-
         <h3>Lista de productos</h3>
         <div class="table-responsive">
             <table>
-                <tr><th>Nombre</th><th>Descripción</th><th>Precio (Bs)</th><th>Stock</th></tr>
+                <tr>
+                    <th>Nombre</th><th>Descripción</th><th>Precio</th><th>Stock</th><th>Acciones</th>
+                </tr>
                 <?php while ($row = $productos->fetch_assoc()): ?>
                 <tr>
                     <td><?= htmlspecialchars($row['nombre']) ?></td>
                     <td><?= htmlspecialchars($row['descripcion']) ?></td>
                     <td><?= number_format($row['precio'], 2) ?></td>
                     <td><?= $row['stock'] ?></td>
+                    <td>
+                        <a href="editar_producto.php?id=<?= $row['id'] ?>" class="btn-edit">Editar</a>
+                    </td>
                 </tr>
                 <?php endwhile; ?>
             </table>
         </div>
     </div>
+    <br><a href="index.php">Volver al panel</a>
+    <script>
 </body>
 </html>

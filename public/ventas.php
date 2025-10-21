@@ -99,9 +99,9 @@ if (isset($recibo)) {
     echo '<div class="container"><div class="card" style="max-width:420px;margin:18px auto;">';
     echo '<h3>Comprobante de Venta</h3>';
     echo '<div style="margin-bottom:10px;">
-        <b>Bazar Kiosko Aqui me quedo Yo</b><br>
-        <span>Celular: 110</span><br>
-        <span>Dirección: Av. Yo quisiera ser tu heroe #77 B/Boqueron</span><br>
+        <b>TIENDA DE ROPA LC</b><br>
+        <span>Celular: 71038292</span><br>
+        <span>Dirección: mercado central#11 B/Satelite Norte</span><br>
     </div>';
     echo '<p><b>N° Venta:</b> ' . $recibo['id'] . '<br>';
     echo '<b>Vendedor:</b> ' . htmlspecialchars($recibo['usuario']) . '<br>';

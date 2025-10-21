@@ -12,13 +12,13 @@
         text-align: center;
         font-weight: 500;
     ">
-        <p style="margin: 0;">&copy; 2025 - KioskoBazar. Derechos reservados JD ☺️.</p>
-        <a href="https://www.youtube.com/@jdav777" target="_blank" style="
+        <p style="margin: 0;">&copy; 2025 - Sistema de ventas LC. Derechos reservados Cleidy y Lua ☺️.</p>
+        <a href="https://www.facebook.com/share/1EqKvskuDe/" target="_blank" style="
             color: #f0f8ff;
             font-weight: bold;
             text-decoration: underline;
         ">
-            📺 Visita nuestro canal de YouTube
+            📺 Visita nuestra cuenta de Facebook
         </a>
     </div>
 </footer>
